@@ -1,0 +1,5 @@
+cn\siwei\fubin\swadmin\casbin\constant\PermissionType.class
+cn\siwei\fubin\swadmin\casbin\adapter\CasbinAdapter.class
+cn\siwei\fubin\swadmin\casbin\mapper\CasbinMapper.class
+cn\siwei\fubin\swadmin\casbin\constant\CasbinAct.class
+cn\siwei\fubin\swadmin\casbin\model\CasbinModel.class
